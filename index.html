@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Free Subdomains for Your CV &amp; Portfolio</title>
+
+  <link rel="icon" href="/favicon.ico" />
+  
+  <!-- Load Tailwind CSS for responsive layout and utility styling -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Load Newsreader (editorial serif) and Inter (clean sans-serif) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&display=swap"
+    rel="stylesheet"
+  />
+
+  <!-- Configure Tailwind theme tokens for warm editorial palette and typography -->
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            serif: ['"Newsreader"', 'Georgia', 'Cambria', '"Times New Roman"', 'serif'],
+            sans: ['"Inter"', '-apple-system', 'BlinkMacSystemFont', 'sans-serif'],
+          },
+          colors: {
+            canvas: '#FAF7F2',
+            cream: '#F2ECE1',
+            ink: '#1E1B18',
+            muted: '#5C554E',
+            subtle: '#7A7269',
+            hairline: '#E5DDD0',
+            accent: {
+              DEFAULT: '#B8522A',
+              hover: '#994220',
+              soft: '#F6E8E2',
+            },
+          },
+        },
+      },
+    };
+  </script>
+
+  <style>
+    /* Editorial typography polish and warm surface defaults */
+    body {
+      background-color: #FAF7F2;
+      color: #1E1B18;
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+    }
+
+    .editorial-serif {
+      font-feature-settings: "kern" 1, "liga" 1;
+    }
+
+    code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+    }
+  </style>
+</head>
+<body class="font-sans bg-canvas text-ink min-h-screen flex flex-col selection:bg-accent/15 selection:text-accent">
+  <!-- 1. Header: Single wordmark on left, FreeDNS link on right -->
+  <header class="w-full border-b border-hairline bg-canvas/95 backdrop-blur-sm">
+    <div class="max-w-4xl mx-auto px-5 sm:px-8 h-16 sm:h-20 flex items-center justify-between">
+      <a
+        href="#"
+        class="font-sans text-base sm:text-lg font-semibold tracking-tight text-ink hover:text-accent transition-colors py-1.5 rounded-lg focus:outline-none focus-visible:ring-2 focus-visible:ring-accent/40"
+      >
+        has-a-great.cv
+      </a>
+
+      <nav aria-label="Primary navigation" class="flex items-center gap-4 sm:gap-6">
+        <a
+          href="#claiming"
+          class="hidden sm:inline-block text-sm text-muted hover:text-ink transition-colors py-2 px-2 rounded-lg focus:outline-none focus-visible:ring-2 focus-visible:ring-accent/40"
+        >
+          Claiming
+        </a>
+        <a
+          href="#setup-guides"
+          class="hidden sm:inline-block text-sm text-muted hover:text-ink transition-colors py-2 px-2 rounded-lg focus:outline-none focus-visible:ring-2 focus-visible:ring-accent/40"
+        >
+          Setup Guides
+        </a>
+        <a
+          href="https://freedns.afraid.org/"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="inline-flex items-center gap-1.5 text-sm font-medium text-accent hover:text-accent-hover transition-colors py-2 px-3 rounded-lg bg-cream border border-hairline focus:outline-none focus-visible:ring-2 focus-visible:ring-accent/40"
+        >
+          <span>FreeDNS</span>
+          <span aria-hidden="true">&rarr;</span>
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="flex-1 w-full">
+    <!-- 2. Hero: Focused headline, concise description, and primary FreeDNS CTA -->
+    <section aria-labelledby="hero-heading" class="max-w-4xl mx-auto px-5 sm:px-8 pt-14 pb-16 sm:pt-20 sm:pb-24">
+      <div class="max-w-2xl">
+        <h1
+          id="hero-heading"
+          class="editorial-serif font-serif text-4xl sm:text-5xl md:text-[3.4rem] font-normal tracking-tight text-ink leading-[1.12]"
+        >
+          Claim a free <span class="italic text-accent">has-a-great.cv</span> address for your CV or portfolio.
+        </h1>
+
+        <p class="mt-6 text-base sm:text-lg text-muted leading-relaxed">
+          Get a memorable, clean web address through FreeDNS at no cost. Point it at your portfolio, resume, or anything to show off your work!
+        </p>
+
+        <div class="mt-8 sm:mt-9 flex flex-col sm:flex-row items-stretch sm:items-center gap-3 sm:gap-4">
+          <a
+            href="https://freedns.afraid.org/"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="inline-flex items-center justify-center rounded-xl bg-accent hover:bg-accent-hover text-white text-sm font-medium px-6 py-3.5 transition-colors focus:outline-none focus-visible:ring-2 focus-visible:ring-accent focus-visible:ring-offset-2 focus-visible:ring-offset-canvas"
+          >
+            Claim on FreeDNS
+          </a>
+          <a
+            href="#setup-guides"
+            class="inline-flex items-center justify-center rounded-xl bg-cream hover:bg-hairline/60 text-ink border border-hairline text-sm font-medium px-6 py-3.5 transition-colors focus:outline-none focus-visible:ring-2 focus-visible:ring-accent/40"
+          >
+            Read Setup Guides
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Warm Hairline Divider -->
+    <div class="max-w-4xl mx-auto px-5 sm:px-8">
+      <div class="h-px bg-hairline w-full"></div>
+    </div>
+
+    <!-- 3. Claiming Your Subdomain -->
+    <section id="claiming" aria-labelledby="claiming-heading" class="max-w-4xl mx-auto px-5 sm:px-8 py-16 sm:py-20">
+      <div class="max-w-2xl mb-10">
+        <p class="text-xs font-semibold uppercase tracking-widest text-accent mb-2">Step-by-Step</p>
+        <h2
+          id="claiming-heading"
+          class="editorial-serif font-serif text-3xl sm:text-4xl font-normal tracking-tight text-ink leading-tight"
+        >
+          Claiming your subdomain on FreeDNS
+        </h2>
+        <p class="mt-3 text-sm sm:text-base text-muted leading-relaxed">
+          Subdomains under <code class="text-ink bg-cream px-1.5 py-0.5 rounded border border-hairline">has-a-great.cv</code>
+          are managed through FreeDNS (<code class="text-ink bg-cream px-1.5 py-0.5 rounded border border-hairline">freedns.afraid.org</code>).
+          Follow these steps to reserve your name:
+        </p>
+      </div>
+
+      <ol class="space-y-4">
+        <li class="bg-cream/70 border border-hairline rounded-2xl p-5 sm:p-6">
+          <div class="flex items-start gap-4">
+            <span class="font-serif text-xl text-accent font-medium leading-none pt-0.5 select-none">1.</span>
+            <div>
+              <h3 class="text-base font-semibold text-ink">Sign in or create a free FreeDNS account</h3>
+              <p class="mt-1.5 text-sm text-muted leading-relaxed">
+                Go to <a href="https://freedns.afraid.org/" target="_blank" rel="noopener noreferrer" class="text-accent underline underline-offset-2 hover:text-accent-hover">freedns.afraid.org</a>,
+                log into your existing account, or register a new free account and verify your email address.
+              </p>
+            </div>
+          </div>
+        </li>
+
+        <li class="bg-cream/70 border border-hairline rounded-2xl p-5 sm:p-6">
+          <div class="flex items-start gap-4">
+            <span class="font-serif text-xl text-accent font-medium leading-none pt-0.5 select-none">2.</span>
+            <div>
+              <h3 class="text-base font-semibold text-ink">Open the shared domain list and find <code class="text-sm font-medium text-ink">has-a-great.cv</code></h3>
+              <p class="mt-1.5 text-sm text-muted leading-relaxed">
+                In your FreeDNS dashboard, navigate to <span class="text-ink font-medium">Subdomains</span> &rarr;
+                <span class="text-ink font-medium">Add a subdomain</span> (or browse the shared registry) and locate
+                <code class="text-ink bg-canvas px-1.5 py-0.5 rounded border border-hairline">has-a-great.cv</code>.
+              </p>
+            </div>
+          </div>
+        </li>
+
+        <li class="bg-cream/70 border border-hairline rounded-2xl p-5 sm:p-6">
+          <div class="flex items-start gap-4">
+            <span class="font-serif text-xl text-accent font-medium leading-none pt-0.5 select-none">3.</span>
+            <div>
+              <h3 class="text-base font-semibold text-ink">Enter your subdomain and pick the right record type</h3>
+              <p class="mt-1.5 text-sm text-muted leading-relaxed">
+                Type your chosen name in the <span class="text-ink font-medium">Subdomain</span> field so it becomes
+                <code class="text-ink bg-canvas px-1.5 py-0.5 rounded border border-hairline">yourname.has-a-great.cv</code>,
+                then choose the record type that matches where your CV or site lives:
+              </p>
+              <ul class="mt-3 space-y-1.5 text-sm text-muted list-disc pl-5">
+                <li><strong class="font-medium text-ink">CNAME</strong> or <strong class="font-medium text-ink">A</strong> record — for hosting a site on platforms like Google Sites or GitHub Pages.</li>
+                <li><strong class="font-medium text-ink">Web Forward</strong> — FreeDNS&rsquo;s built-in HTTP redirect, ideal when you want to send visitors directly to a PDF file or external link.</li>
+              </ul>
+            </div>
+          </div>
+        </li>
+      </ol>
+    </section>
+
+    <!-- Warm Hairline Divider -->
+    <div class="max-w-4xl mx-auto px-5 sm:px-8">
+      <div class="h-px bg-hairline w-full"></div>
+    </div>
+
+    <!-- 4. Setup Guides: Clearly labeled by service, no interactive selector/tabs -->
+    <section id="setup-guides" aria-labelledby="guides-heading" class="max-w-4xl mx-auto px-5 sm:px-8 py-16 sm:py-20">
+      <div class="max-w-2xl mb-10">
+        <p class="text-xs font-semibold uppercase tracking-widest text-accent mb-2">Hooking It Up</p>
+        <h2
+          id="guides-heading"
+          class="editorial-serif font-serif text-3xl sm:text-4xl font-normal tracking-tight text-ink leading-tight"
+        >
+          Connecting your subdomain
+        </h2>
+        <p class="mt-3 text-sm sm:text-base text-muted leading-relaxed">
+          Each option below shows how to connect <code class="text-ink bg-cream px-1.5 py-0.5 rounded border border-hairline">yourname.has-a-great.cv</code>
+          to a specific destination.
+        </p>
+      </div>
+
+      <div class="space-y-8">
+        <!-- Service Guide 1: Google Sites -->
+        <article id="guide-google-sites" aria-labelledby="google-sites-title" class="bg-cream/60 border border-hairline rounded-2xl p-6 sm:p-8">
+          <div class="flex flex-wrap items-center justify-between gap-2 pb-4 border-b border-hairline">
+            <h3 id="google-sites-title" class="font-serif text-2xl sm:text-[1.7rem] font-normal text-ink">
+              Google Sites
+            </h3>
+            <span class="text-xs font-medium text-accent bg-accent-soft px-2.5 py-1 rounded-md">
+              CNAME &amp; Custom Domain
+            </span>
+          </div>
+
+          <ol class="mt-5 space-y-3 text-sm sm:text-base text-muted leading-relaxed list-decimal pl-5">
+            <li>
+              In <span class="text-ink font-medium">Google Sites</span>, open your published site, go to
+              <span class="text-ink font-medium">Settings &rarr; Custom domains</span>, and enter
+              <code class="text-ink bg-canvas px-1.5 py-0.5 rounded border border-hairline">yourname.has-a-great.cv</code>.
+            </li>
+            <li>
+              In FreeDNS, create or edit your <code class="text-ink bg-canvas px-1.5 py-0.5 rounded border border-hairline">yourname.has-a-great.cv</code>
+              subdomain with record type <strong class="font-medium text-ink">CNAME</strong> pointing to
+              <code class="text-ink bg-canvas px-1.5 py-0.5 rounded border border-hairline">ghs.googlehosted.com</code> (or the target value shown in your Google Sites domain setup).
+            </li>
+            <li>
+              Complete domain ownership verification if prompted, save the mapping in Google Sites, and allow time for DNS propagation and automatic SSL certificate provisioning before testing in a browser.
+            </li>
+          </ol>
+        </article>
+
+        <!-- Service Guide 2: GitHub Pages -->
+        <article id="guide-github-pages" aria-labelledby="github-pages-title" class="bg-cream/60 border border-hairline rounded-2xl p-6 sm:p-8">
+          <div class="flex flex-wrap items-center justify-between gap-2 pb-4 border-b border-hairline">
+            <h3 id="github-pages-title" class="font-serif text-2xl sm:text-[1.7rem] font-normal text-ink">
+              GitHub Pages
+            </h3>
+            <span class="text-xs font-medium text-accent bg-accent-soft px-2.5 py-1 rounded-md">
+              CNAME or A Records
+            </span>
+          </div>
+
+          <ol class="mt-5 space-y-3 text-sm sm:text-base text-muted leading-relaxed list-decimal pl-5">
+            <li>
+              In your GitHub repository, open <span class="text-ink font-medium">Settings &rarr; Pages</span>, enter
+              <code class="text-ink bg-canvas px-1.5 py-0.5 rounded border border-hairline">yourname.has-a-great.cv</code>
+              under <span class="text-ink font-medium">Custom domain</span>, and click <span class="text-ink font-medium">Save</span> (this adds a <code class="text-ink bg-canvas px-1.5 py-0.5 rounded border border-hairline">CNAME</code> file to your repository).
+            </li>
+            <li>
+              In FreeDNS, point <code class="text-ink bg-canvas px-1.5 py-0.5 rounded border border-hairline">yourname.has-a-great.cv</code>
+              to GitHub Pages using a <strong class="font-medium text-ink">CNAME</strong> record set to
+              <code class="text-ink bg-canvas px-1.5 py-0.5 rounded border border-hairline">&lt;username&gt;.github.io</code>, or configure GitHub Pages <strong class="font-medium text-ink">A</strong> records as listed in GitHub&rsquo;s custom domain documentation.
+            </li>
+            <li>
+              Once DNS resolves, return to <span class="text-ink font-medium">Settings &rarr; Pages</span> in GitHub and enable <span class="text-ink font-medium">Enforce HTTPS</span> after GitHub finishes issuing the TLS certificate.
+            </li>
+          </ol>
+        </article>
+
+        <!-- Service Guide 3: Direct PDF File via FreeDNS Web Forward -->
+        <article id="guide-pdf-web-forward" aria-labelledby="pdf-guide-title" class="bg-cream/60 border border-hairline rounded-2xl p-6 sm:p-8">
+          <div class="flex flex-wrap items-center justify-between gap-2 pb-4 border-b border-hairline">
+            <h3 id="pdf-guide-title" class="font-serif text-2xl sm:text-[1.7rem] font-normal text-ink">
+              Direct PDF File (via FreeDNS Web Forward)
+            </h3>
+            <span class="text-xs font-medium text-accent bg-accent-soft px-2.5 py-1 rounded-md">
+              FreeDNS Web Forward
+            </span>
+          </div>
+
+          <ol class="mt-5 space-y-3 text-sm sm:text-base text-muted leading-relaxed list-decimal pl-5">
+            <li>
+              Upload your resume or CV PDF to a reachable URL—such as a public file host, cloud storage share link, or a <code class="text-ink bg-canvas px-1.5 py-0.5 rounded border border-hairline">resume.pdf</code> file hosted in a repository or static site—and copy the full destination URL.
+            </li>
+            <li>
+              In FreeDNS, create or edit <code class="text-ink bg-canvas px-1.5 py-0.5 rounded border border-hairline">yourname.has-a-great.cv</code>
+              and select <strong class="font-medium text-ink">Web Forward</strong> as the record/forwarding type.
+            </li>
+            <li>
+              Paste your PDF&rsquo;s destination URL into the target field and save. How FreeDNS&rsquo;s Web Forward works: instead of hosting the PDF file itself, FreeDNS responds to requests for <code class="text-ink bg-canvas px-1.5 py-0.5 rounded border border-hairline">yourname.has-a-great.cv</code> with an HTTP redirect (such as a 301/302 redirect or frame/redirect wrapper depending on your FreeDNS option) that sends visitors straight to your PDF URL.
+            </li>
+          </ol>
+
+          <p class="mt-4 text-xs sm:text-sm text-muted bg-canvas border border-hairline rounded-xl p-3.5 leading-relaxed">
+            <strong class="font-medium text-ink">Tip:</strong> Whenever you update your CV, replace the PDF file at your
+            destination link (or update the Web Forward URL in FreeDNS) so <code class="text-ink">yourname.has-a-great.cv</code>
+            always points to your current version.
+          </p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <!-- 5. Footer: Clean, understated note on FreeDNS hosting -->
+  <footer class="w-full border-t border-hairline bg-cream/50">
+    <div class="max-w-4xl mx-auto px-5 sm:px-8 py-8 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3 text-sm text-muted">
+      <div>
+        <span class="font-medium text-ink">has-a-great.cv</span>
+        <span class="mx-2 text-subtle" aria-hidden="true">&middot;</span>
+        <span>Subdomains hosted via <a href="https://freedns.afraid.org/" target="_blank" rel="noopener noreferrer" class="text-accent underline underline-offset-2 hover:text-accent-hover">FreeDNS (afraid.org)</a>.</span>
+      </div>
+      <div class="text-xs text-subtle">
+        Free community DNS &amp; Web Forward redirects
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
